@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SlashKeys is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://slashkeys.com/
+SlashKeys is a free price comparison site for PC and console game keys. It tracks live prices for digital game keys, software licenses, gift cards and subscriptions across 52 stores, offering instant digital delivery without signup. The service covers over 18,600 titles and provides the cheapest buyable offers first, updating continuously to reflect market changes.
+
+**Areas:** Company · Gaming · PriceComparison · DigitalKeys · API
+
+## SlashKeys on APIs.io
+
+Everything profiled for SlashKeys is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/slashkeys-com/](https://apis.io/providers/slashkeys-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [SlashKeys All Time Lows API](https://apis.io/apis/slashkeys-com/slashkeys-com-all-time-lows-api/) — The All Time Lows API from SlashKeys, for all time lows.
+- [SlashKeys Deals API](https://apis.io/apis/slashkeys-com/slashkeys-com-deals-api/) — The Deals API from SlashKeys, for deals.
+- [SlashKeys Free Games API](https://apis.io/apis/slashkeys-com/slashkeys-com-free-games-api/) — The Free Games API from SlashKeys, for free games.
+- [SlashKeys Games API](https://apis.io/apis/slashkeys-com/slashkeys-com-games-api/) — The Games API from SlashKeys, for games.
+- [SlashKeys Search API](https://apis.io/apis/slashkeys-com/slashkeys-com-search-api/) — The Search API from SlashKeys, for search.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SlashKeys Agentic Access](https://apis.io/agentic-access/slashkeys-com/slashkeys-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SlashKeys API Rules](https://apis.io/rules/slashkeys-com/slashkeys-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SlashKeys Domain Security](https://apis.io/security/slashkeys-com/slashkeys-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SlashKeys Plans Pricing](https://apis.io/plans/slashkeys-com/slashkeys-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://slashkeys.com/)
+- [Documentation](https://slashkeys.com/developers)
+- [Getting started](https://slashkeys.com/guides/baldurs-gate-3/beginner-tips)
+- [API reference](https://slashkeys.com/developers)
+- [Blog](https://slashkeys.com/blog)
+- [Terms of service](https://slashkeys.com/terms)
+- [Privacy policy](https://slashkeys.com/privacy)
+- [GitHub](https://github.com/slashkeys)
+
+## API Evangelist rating
+
+**Kin Score 41.8** — developing · rubric 0.30.0 · scored 2026-12-20
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 42.7 |
+| Contract governance | 65.5 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 40.0 |
+
+**Agent readiness 29.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/slashkeys-com/](https://apis.io/providers/slashkeys-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SlashKeys: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/slashkeys-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
